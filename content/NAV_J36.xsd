@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J36/1.10.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J36/1.11.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J36/1.10.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J36/1.11.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <element name="Doc_NAV_J36"
@@ -11014,20 +11014,6 @@
                </restriction>
             </simpleType>
          </element>
-         <element name="Field_0DXXXXB003A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám (ADATS_HZAR_KI.LAPSZAM1)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="2"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
       </all>
    </complexType>
    <complexType name="FieldGroup_NAV_J36_120050_Type">
@@ -11175,20 +11161,6 @@
             <simpleType>
                <restriction base="string">
                   <enumeration value="műanyag"/>
-               </restriction>
-            </simpleType>
-         </element>
-         <element name="Field_0EXXXXB003A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám (ADATS_HZAR_KI.LAPSZAM2)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="2"/>
-                  <pattern value="[0-9]+"/>
                </restriction>
             </simpleType>
          </element>
